@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="WIEYZD" name="JBStudioV2" projectType="guiapp" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1">
+  <MAINGROUP id="WQqBUG" name="JBStudioV2">
+    <GROUP id="{D067FE73-FCEE-AC4A-1BBD-7094B36DC649}" name="Source">
+      <GROUP id="{4FA81603-1BBA-A838-12A2-E7B4A45CD38C}" name="App">
+        <FILE id="SryEQd" name="JBScreenManager.cpp" compile="1" resource="0"
+              file="Source/App/JBScreenManager.cpp"/>
+        <FILE id="RwZn0X" name="JBScreenManager.h" compile="0" resource="0"
+              file="Source/App/JBScreenManager.h"/>
+      </GROUP>
+      <GROUP id="{F539B6BB-3AC5-5C37-D42C-F4A1B723934E}" name="Assets"/>
+      <GROUP id="{0F443A2D-F47C-DDDD-7FF1-359DEB20A1DD}" name="Core">
+        <GROUP id="{F6C9EB52-F541-72AA-48BC-15A3B7B9F4EE}" name="Audio"/>
+        <GROUP id="{0E285E58-3226-DEA6-BAE6-CE55B5175EE2}" name="Project"/>
+        <GROUP id="{81C9FB9B-5564-2666-F4BB-C5E1DE1FD4C7}" name="Theme">
+          <FILE id="v8DFnA" name="JBTheme.cpp" compile="1" resource="0" file="Source/Core/Theme/JBTheme.cpp"/>
+          <FILE id="mAfOmJ" name="JBTheme.h" compile="0" resource="0" file="Source/Core/Theme/JBTheme.h"/>
+          <FILE id="aKPetc" name="JBThemeManager.cpp" compile="1" resource="0"
+                file="Source/Core/Theme/JBThemeManager.cpp"/>
+          <FILE id="OGdSVd" name="JBThemeManager.h" compile="0" resource="0"
+                file="Source/Core/Theme/JBThemeManager.h"/>
+        </GROUP>
+        <GROUP id="{B559FC6A-DEC4-119C-3055-800D2A8D0CCA}" name="Transport"/>
+        <GROUP id="{6E4FF405-CC8D-F3FF-0E06-E9D6ED16D8DC}" name="Undo"/>
+      </GROUP>
+      <GROUP id="{9FEFBEF2-648F-122D-99F8-D9FF2DF2E949}" name="Modules">
+        <GROUP id="{4BFE4FA9-474E-28B3-3375-5053C03E2502}" name="Browser"/>
+        <GROUP id="{7930A108-ABA8-D49C-F59A-DB789B38D1CF}" name="ChannelRack"/>
+        <GROUP id="{598D8795-3E4A-B7FF-B39A-75C5179FE5F3}" name="Dashboard">
+          <FILE id="o1JOD4" name="DashboardComponent.cpp" compile="1" resource="0"
+                file="Source/Modules/Dashboard/DashboardComponent.cpp"/>
+          <FILE id="zTsVzK" name="DashboardComponent.h" compile="0" resource="0"
+                file="Source/Modules/Dashboard/DashboardComponent.h"/>
+        </GROUP>
+        <GROUP id="{53D178F2-7F06-A5CE-3B28-9C0FCF079B35}" name="Mixer"/>
+        <GROUP id="{7A98BBCA-A4D6-FBC4-0A85-3988EC05DCBF}" name="PianoRoll"/>
+        <GROUP id="{2647D12B-516B-103A-4295-BEF0E63F2B16}" name="Playlist"/>
+        <GROUP id="{31481DE2-7E13-0164-265A-59D5F9048961}" name="PluginHub"/>
+        <GROUP id="{3A03B47A-BE62-CF8C-0B65-50A96859B929}" name="Workspace"/>
+      </GROUP>
+      <GROUP id="{5F5BBA94-E10C-8887-2781-4609857EC495}" name="UI">
+        <FILE id="WjHspG" name="JBButton.cpp" compile="1" resource="0" file="Source/UI/JBButton.cpp"/>
+        <FILE id="UJgMxS" name="JBButton.h" compile="0" resource="0" file="Source/UI/JBButton.h"/>
+        <FILE id="GL1X33" name="JBComboBox.cpp" compile="1" resource="0" file="Source/UI/JBComboBox.cpp"/>
+        <FILE id="xOqm0l" name="JBComboBox.h" compile="0" resource="0" file="Source/UI/JBComboBox.h"/>
+        <FILE id="AzBqb3" name="JBLabel.cpp" compile="1" resource="0" file="Source/UI/JBLabel.cpp"/>
+        <FILE id="WeRQg2" name="JBLabel.h" compile="0" resource="0" file="Source/UI/JBLabel.h"/>
+        <FILE id="gIMku3" name="JBLookAndFeel.cpp" compile="1" resource="0"
+              file="Source/UI/JBLookAndFeel.cpp"/>
+        <FILE id="vsxmkh" name="JBLookAndFeel.h" compile="0" resource="0" file="Source/UI/JBLookAndFeel.h"/>
+        <FILE id="WcWUHv" name="JBPanel.cpp" compile="1" resource="0" file="Source/UI/JBPanel.cpp"/>
+        <FILE id="NWqGBK" name="JBPanel.h" compile="0" resource="0" file="Source/UI/JBPanel.h"/>
+        <FILE id="QFMEI8" name="JBWindow.cpp" compile="1" resource="0" file="Source/UI/JBWindow.cpp"/>
+        <FILE id="Bse6ZV" name="JBWindow.h" compile="0" resource="0" file="Source/UI/JBWindow.h"/>
+      </GROUP>
+      <FILE id="yyWei0" name="Main.cpp" compile="1" resource="0" file="Source/Main.cpp"/>
+      <FILE id="JJkK5r" name="MainComponent.cpp" compile="1" resource="0"
+            file="Source/MainComponent.cpp"/>
+      <FILE id="AlZZac" name="MainComponent.h" compile="0" resource="0" file="Source/MainComponent.h"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_analytics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_animation" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="0"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_box2d" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_cryptography" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1"/>
+  <EXPORTFORMATS>
+    <VS2026 targetFolder="Sources">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="JBStudioV2"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="JBStudioV2"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_analytics" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_animation" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_basics" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_box2d" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_cryptography" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="../../OneDrive/Desktop/juce-8.0.13-windows/JUCE/modules"/>
+      </MODULEPATHS>
+    </VS2026>
+  </EXPORTFORMATS>
+</JUCERPROJECT>
